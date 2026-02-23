@@ -1,0 +1,34 @@
+# Core server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==14.1
+msgpack>=1.0.0
+python-multipart>=0.0.6
+
+# Computer vision
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+
+# Object detection
+ultralytics==8.3.50
+
+# MiDaS depth estimation (Level 1 fallback)
+torch>=2.0.0
+timm>=0.9.0
+
+# Tracking
+filterpy==1.4.5
+scipy==1.14.1
+lap==0.5.12
+
+# HUD overlay (optional — system works without it)
+mediapipe==0.10.21
+
+# Performance optimizations
+numba>=0.58.0
+
+# Utilities
+pydantic==2.10.3
+
+# LiDAR support (optional — install for iPhone Record3D)
+# record3d==1.4.1

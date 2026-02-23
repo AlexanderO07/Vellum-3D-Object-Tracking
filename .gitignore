@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+backend/venv/
+backend/*.onnx
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Models (auto-downloaded, large binaries)
+*.pt
+hub/
+backend/yolov8n_openvino_model/
+
+# Custom training data (may contain personal images)
+backend/custom_training/*/
+backend/entity_gallery.json
+
+# Numba JIT cache
+backend/__pycache__/*.nbc
+backend/__pycache__/*.nbi
+
+# Personal notes (local only)
+brag.txt
+hardware.txt
+reference.txt
+setup.txt
+todo.txt
+trackable.txt
+
+# Environment
+.env
+.env.local
+.env.*.local
